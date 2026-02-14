@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>shopcart</title>
+  </head>
+  <body class="bg-[#0f172a]">
+    <main class="flex bg-[#334155] flex-col gap-8 p-4 rounded-xs">
+      <div
+        class="flex justify-between items-center border-b-2 border-[#ece7ef] p-3"
+      >
+        <h1 class="text-[#60a5fa] text-3xl">Shopping Cart</h1>
+        <span class="text-[#94a3b8]"> 3 items</span>
+      </div>
+      <section
+        class="flex flex-col justify-start gap-2 bg-[#0f172a] rounded-xl p-4"
+      >
+        <div class="flex items-center gap-2 p-4">
+          <img class="w-12.5 h-12.5" src="./headphone.jfif" alt="" />
+          <div class="flex flex-col items-start gap-2">
+            <h1 class="text-white">Wireless Headphones</h1>
+            <span class="text-[#94a3b8] text-xs">$99.99 </span>
+          </div>
+        </div>
+        <div class="flex justify-start gap-6">
+          <div class="flex gap-2 p-2 border rounded-xl">
+            <button>
+              <i
+                class="fa-solid fa-minus bg-[#2563ea] rounded-sm text-2xl text-white"
+              ></i>
+            </button>
+            <span class="text-white">1</span>
+            <button>
+              <i
+                class="fa-solid fa-plus bg-[#2563ea] rounded-sm text-white text-2xl"
+              ></i>
+            </button>
+          </div>
+          <div class="flex justify-center items-center gap-2">
+            <span class="text-[#60a5fa] text-xl">$99.99</span>
+            <button>
+              <i class="fa-solid fa-xmark bg-red-700 text-2xl rounded-sm"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section
+        class="flex flex-col justify-start gap-2 p-4 rounded-xl bg-[#0f172a]"
+      >
+        <div class="flex items-center gap-2 p-4">
+          <img class="w-12.5 h-12.5" src="./Watch.jfif" alt="" />
+          <div class="flex flex-col items-start gap-2">
+            <h1 class="text-white">Smart Watch</h1>
+            <span class="text-[#94a3b8] text-xs">$199.99 </span>
+          </div>
+        </div>
+        <div class="flex justify-start gap-6">
+          <div class="flex gap-2 p-2 rounded-xl">
+            <button>
+              <i
+                class="fa-solid fa-minus bg-[#2563ea] rounded-sm text-2xl text-white"
+              ></i>
+            </button>
+            <span class="text-white">1</span>
+            <button>
+              <i
+                class="fa-solid fa-plus bg-[#2563ea] rounded-sm text-white text-2xl"
+              ></i>
+            </button>
+          </div>
+          <div class="flex justify-center items-center gap-2">
+            <span class="text-[#60a5fa] text-xl">$19.99</span>
+            <button>
+              <i class="fa-solid fa-xmark bg-red-700 text-2xl rounded-sm"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section
+        class="flex flex-col justify-start gap-2 bg-[#0f172a] p-4 rounded-xl"
+      >
+        <div class="flex items-center gap-2 p-4">
+          <img class="w-12.5 h-12.5" src="./shoes.jfif" alt="" />
+          <div class="flex flex-col items-start gap-2">
+            <h1 class="text-white">shoes</h1>
+            <span class="text-[#94a3b8] text-xs">$99.99 </span>
+          </div>
+        </div>
+        <div class="flex justify-start gap-6">
+          <div class="flex gap-2 p-2 border rounded-xl">
+            <button>
+              <i
+                class="fa-solid fa-minus bg-[#2563ea] rounded-sm text-2xl text-white"
+              ></i>
+            </button>
+            <span class="text-white">1</span>
+            <button>
+              <i
+                class="fa-solid fa-plus bg-[#2563ea] rounded-sm text-white text-2xl"
+              ></i>
+            </button>
+          </div>
+          <div class="flex justify-center items-center gap-2">
+            <span class="text-[#60a5fa] text-xl">$19.99</span>
+            <button>
+              <i class="fa-solid fa-xmark bg-red-700 text-2xl rounded-sm"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="flex flex-col bg-[#0f172a] p-2 gap-2 rounded-xl">
+        <div class="flex justify-between p-2 gap-2">
+          <span class="text-white">Subtotal</span>
+          <span class="text-white">$519.96 </span>
+        </div>
+        <div class="flex justify-between p-2 border-b gap-2">
+          <span class="text-white">Shipping</span>
+          <span class="text-white">$10.00 </span>
+        </div>
+        <div class="flex justify-between p-2 gap-2">
+          <span class="text-[#3b82f6] text-2xl">Total</span>
+          <span class="text-[#3b82f6] text-2xl">$529.96 </span>
+        </div>
+        <span
+          class="flex justify-center items-center border p-3 gap-4 text-white bg-[#3b82f6] rounded-xl"
+          >Checkout
+        </span>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
